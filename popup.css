@@ -1,0 +1,230 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 6px;
+  width: 340px;
+  background: #d4d0c8;
+  font-family: Tahoma, Verdana, Arial, sans-serif;
+  font-size: 12px;
+  color: #000000;
+}
+
+body.dark-ui {
+  background: #1a202c;
+  color: #e2eaf5;
+}
+
+.window {
+  background: #d4d0c8;
+  border-top: 2px solid #ffffff;
+  border-left: 2px solid #ffffff;
+  border-right: 2px solid #404040;
+  border-bottom: 2px solid #404040;
+}
+
+body.dark-ui .window {
+  background: #232a37;
+  border-top: 2px solid #4b5973;
+  border-left: 2px solid #4b5973;
+  border-right: 2px solid #0d1016;
+  border-bottom: 2px solid #0d1016;
+}
+
+.title-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 5px 7px;
+  background: linear-gradient(90deg, #0a246a 0%, #3b7dd8 55%, #a6caf0 100%);
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 12px;
+}
+
+body.dark-ui .title-bar {
+  background: linear-gradient(180deg, #435269 0%, #242e3d 49%, #161d27 51%, #232f40 100%);
+  border-bottom: 1px solid #0b0e14;
+}
+
+.title-badge {
+  background: #d4d0c8;
+  color: #000000;
+  font-size: 10px;
+  padding: 1px 5px;
+  border-top: 1px solid #ffffff;
+  border-left: 1px solid #ffffff;
+  border-right: 1px solid #404040;
+  border-bottom: 1px solid #404040;
+}
+
+body.dark-ui .title-badge {
+  background: #141923;
+  color: #66d9ff;
+  border: 1px solid #4a5a75;
+}
+
+.window-body {
+  padding: 8px;
+}
+
+.master-row {
+  margin-bottom: 8px;
+  padding: 5px 7px;
+  background: #ece9d8;
+  border-top: 1px solid #808080;
+  border-left: 1px solid #808080;
+  border-right: 1px solid #ffffff;
+  border-bottom: 1px solid #ffffff;
+}
+
+body.dark-ui .master-row {
+  background: #181d27;
+  border: 1px solid #3c485e;
+}
+
+.res-indicator {
+  margin-top: 3px;
+  font-size: 11px;
+  color: #444444;
+  padding-left: 19px;
+}
+
+body.dark-ui .res-indicator {
+  color: #8fb8e6;
+}
+
+.bold-label {
+  font-weight: bold;
+}
+
+.group-box {
+  margin: 0 0 8px 0;
+  padding: 6px 8px;
+  border: 1px solid #808080;
+  box-shadow: inset 1px 1px 0 #ffffff;
+}
+
+body.dark-ui .group-box {
+  border-color: #3f4c63;
+  box-shadow: inset 1px 1px 0 rgba(255, 255, 255, 0.06);
+}
+
+.group-box legend {
+  padding: 0 4px;
+  font-weight: bold;
+  color: #003399;
+}
+
+body.dark-ui .group-box legend {
+  color: #66d4ff;
+}
+
+.mode-pills {
+  display: flex;
+  gap: 6px;
+}
+
+.mode-pill {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 4px 6px;
+  cursor: pointer;
+  background: #ece9d8;
+  border: 1px solid #808080;
+  font-size: 11px;
+}
+
+body.dark-ui .mode-pill {
+  background: #1b222e;
+  border-color: #46556e;
+  color: #e2eaf5;
+}
+
+.checkbox-row,
+.radio-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+  margin: 4px 0;
+  cursor: pointer;
+  line-height: 1.3;
+}
+
+.checkbox-row input,
+.radio-row input {
+  margin: 2px 0 0 0;
+}
+
+.site-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-top: 4px;
+}
+
+.site-host {
+  font-size: 11px;
+  color: #333333;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 175px;
+}
+
+body.dark-ui .site-host {
+  color: #b7c8de;
+}
+
+.retro-btn {
+  background: #d4d0c8;
+  color: #000000;
+  font-family: Tahoma, Verdana, sans-serif;
+  font-size: 11px;
+  padding: 4px 8px;
+  cursor: pointer;
+  border-top: 2px solid #ffffff;
+  border-left: 2px solid #ffffff;
+  border-right: 2px solid #404040;
+  border-bottom: 2px solid #404040;
+  white-space: nowrap;
+}
+
+body.dark-ui .retro-btn {
+  background: linear-gradient(180deg, #435066 0%, #2a3342 100%);
+  color: #eef6ff;
+  border: 1px solid #596b88;
+}
+
+.retro-btn:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+
+.title-right {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.lang-select {
+  font-family: Tahoma, Verdana, sans-serif;
+  font-size: 10px;
+  padding: 1px 3px;
+  background: #ece9d8;
+  color: #000000;
+  border: 1px solid #404040;
+  cursor: pointer;
+}
+body.dark-ui .lang-select {
+  background: #141923;
+  color: #e2eaf5;
+  border-color: #4a5a75;
+}
+
+.btn-group { display: flex; gap: 4px; }

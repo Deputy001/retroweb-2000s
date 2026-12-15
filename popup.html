@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <title>RetroWeb 2000s</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="window" id="popupWindow">
+    <div class="title-bar">
+      <span class="title-text">RetroWeb 2000s</span>
+      <div class="title-right">
+        <select id="langSelect" class="lang-select" aria-label="Language">
+          <option value="auto">Auto</option>
+          <option value="tr">TR</option>
+          <option value="en">EN</option>
+          <option value="de">DE</option>
+          <option value="fr">FR</option>
+          <option value="es">ES</option>
+          <option value="ru">RU</option>
+        </select>
+        <span class="title-badge">v1.0</span>
+      </div>
+    </div>
+
+    <div class="window-body">
+      <div class="master-row">
+        <label class="checkbox-row bold-label">
+          <input type="checkbox" id="enabled" />
+          <span data-i18n="enableGlobal"></span>
+        </label>
+        <div class="res-indicator" id="resIndicator">—</div>
+      </div>
+
+      <fieldset class="group-box">
+        <legend data-i18n="colorModeTitle"></legend>
+        <div class="mode-pills">
+          <label class="mode-pill">
+            <input type="radio" name="colorMode" value="light" />
+            <span data-i18n="modeLight"></span>
+          </label>
+          <label class="mode-pill">
+            <input type="radio" name="colorMode" value="dark" />
+            <span data-i18n="modeDark"></span>
+          </label>
+          <label class="mode-pill">
+            <input type="radio" name="colorMode" value="auto" />
+            <span data-i18n="modeAuto"></span>
+          </label>
+        </div>
+      </fieldset>
+
+      <fieldset class="group-box">
+        <legend data-i18n="eraTitle"></legend>
+        <label class="radio-row">
+          <input type="radio" name="era" value="early2000s" />
+          <span><strong data-i18n="eraClassicTitle"></strong> <span data-i18n="eraClassicDesc"></span></span>
+        </label>
+        <label class="radio-row">
+          <input type="radio" name="era" value="web20" />
+          <span><strong data-i18n="eraWeb20Title"></strong> <span data-i18n="eraWeb20Desc"></span></span>
+        </label>
+        <label class="radio-row">
+          <input type="radio" name="era" value="aero" />
+          <span><strong data-i18n="eraAeroTitle"></strong> <span data-i18n="eraAeroDesc"></span></span>
+        </label>
+      </fieldset>
+
+      <fieldset class="group-box">
+        <legend data-i18n="optionsTitle"></legend>
+        <label class="checkbox-row">
+          <input type="checkbox" id="autoResolution" />
+          <span data-i18n="optAutoRes"></span>
+        </label>
+        <label class="checkbox-row">
+          <input type="checkbox" id="bgTexture" />
+          <span data-i18n="optTexture"></span>
+        </label>
+        <label class="checkbox-row">
+          <input type="checkbox" id="compactDensity" />
+          <span data-i18n="optDensity"></span>
+        </label>
+        <label class="checkbox-row">
+          <input type="checkbox" id="classicLinks" />
+          <span data-i18n="optLinks"></span>
+        </label>
+        <label class="checkbox-row">
+          <input type="checkbox" id="beveledControls" />
+          <span data-i18n="optControls"></span>
+        </label>
+        <label class="checkbox-row">
+          <input type="checkbox" id="retroScrollbars" />
+          <span data-i18n="optScroll"></span>
+        </label>
+        <label class="checkbox-row">
+          <input type="checkbox" id="statusBar" />
+          <span data-i18n="optStatus"></span>
+        </label>
+        <label class="checkbox-row">
+          <input type="checkbox" id="crtOverlay" />
+          <span data-i18n="optCrt"></span>
+        </label>
+      </fieldset>
+
+      <div class="site-row">
+        <span id="siteHost" class="site-host">—</span>
+        <div class="btn-group">
+          <button id="resetBtn" type="button" class="retro-btn" data-i18n="resetBtn"></button>
+          <button id="toggleSiteBtn" type="button" class="retro-btn"></button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,990 @@
+/* ==========================================================================
+   RetroWeb 2000s v1.0 — Release Stylesheet
+   3 Eras (Classic 2000–2004 | Web 2.0 2005–2008 | Frutiger Aero 2007–2010)
+   × Light/Dark Modes + Auto-Resolution + Print/Video/Editor Safety
+   ========================================================================== */
+
+html.retroweb-active {
+  scroll-behavior: auto !important;
+  -webkit-font-smoothing: none !important;
+  font-smooth: never !important;
+}
+
+/* Classic 2000s Windows XP Text Selection */
+html.retroweb-active ::selection {
+  background: #316ac5 !important;
+  color: #ffffff !important;
+}
+
+/* ---------- Override Modern Site CSS Variables (Pierces Shadow DOM!) ---------- */
+html.retroweb-active[data-retroweb-mode="light"],
+html.retroweb-active[data-retroweb-mode="light"] body,
+html.retroweb-active[data-retroweb-mode="light"] .theme-dark,
+html.retroweb-active[data-retroweb-mode="light"] shreddit-app,
+html.retroweb-active[data-retroweb-mode="light"] auth-flow-modal,
+html.retroweb-active[data-retroweb-mode="light"] faceplate-text-input,
+html.retroweb-active[data-retroweb-mode="light"] faceplate-search-input,
+html.retroweb-active[data-retroweb-mode="light"] reddit-search-large,
+html.retroweb-active[data-retroweb-mode="light"] rpl-modal-card,
+html.retroweb-active[data-retroweb-mode="light"] rpl-dropdown {
+  color-scheme: light !important;
+  /* YouTube */
+  --yt-spec-base-background: #eef3f9 !important;
+  --yt-spec-raised-background: #ffffff !important;
+  --yt-spec-menu-background: #ffffff !important;
+  --yt-spec-general-background-a: #eef3f9 !important;
+  --yt-spec-general-background-b: #e2ebf5 !important;
+  --yt-spec-text-primary: #111827 !important;
+  --yt-spec-text-secondary: #374151 !important;
+  --yt-spec-icon-inactive: #374151 !important;
+  --yt-spec-icon-active-other: #102a43 !important;
+  /* Reddit (Shreddit / Faceplate / RPL Shadow DOM inputs, search bar, modals & hover states) */
+  --color-neutral-background: #eef3f9 !important;
+  --color-neutral-background-weak: #e3ecf6 !important;
+  --color-neutral-background-medium: #f4f7fb !important;
+  --color-neutral-background-strong: #ffffff !important;
+  --color-neutral-background-hover: #dbe7f5 !important;
+  --color-neutral-background-selected: #cfe0f5 !important;
+  --color-neutral-background-container: #ffffff !important;
+  --color-neutral-background-container-strong: #f0f4f9 !important;
+  --color-neutral-background-container-hidden: #f0f4f9 !important;
+  --color-neutral-content: #111827 !important;
+  --color-neutral-content-strong: #000000 !important;
+  --color-neutral-content-weak: #374151 !important;
+  --color-neutral-content-disabled: #6b7280 !important;
+  --color-neutral-border: #8fa5be !important;
+  --color-neutral-border-weak: #b6c6d8 !important;
+  --color-neutral-border-medium: #8fa5be !important;
+  --color-neutral-border-strong: #5c7696 !important;
+  --color-secondary-background: #eef3f9 !important;
+  --color-secondary-background-hover: #dce8f6 !important;
+  --color-secondary-background-selected: #cedff3 !important;
+  --color-secondary-plain-hover: #dce8f6 !important;
+  --color-input-secondary-background: #f4f7fb !important;
+  --color-input-secondary-background-hover: #e4eef9 !important;
+  --color-interactive-background: #eef3f9 !important;
+  --color-interactive-background-hover: #dce8f6 !important;
+  --color-interactive-pressed: #c9ddf2 !important;
+  --color-button-secondary-background: #e8f0f9 !important;
+  --color-button-secondary-background-hover: #d6e4f4 !important;
+  --color-button-secondary-background-active: #c4d8ef !important;
+  --color-button-secondary-text: #102a43 !important;
+  --color-button-plain-background-hover: #dce8f6 !important;
+  --color-button-plain-text: #102a43 !important;
+  --color-field-background: #ffffff !important;
+  --color-field-border: #7f9db9 !important;
+  --color-field-text: #111827 !important;
+  --color-tone-1: #111827 !important;
+  --color-tone-2: #374151 !important;
+  --color-tone-3: #4b5563 !important;
+  --color-tone-4: #8fa5be !important;
+  --color-tone-5: #dce6f2 !important;
+  --color-tone-6: #edf2f8 !important;
+  --color-tone-7: #ffffff !important;
+  /* GitHub Primer */
+  --bgColor-default: #ffffff !important;
+  --bgColor-muted: #e9eff7 !important;
+  --bgColor-inset: #e2ebf5 !important;
+  --fgColor-default: #111827 !important;
+  --fgColor-muted: #374151 !important;
+  --borderColor-default: #a3bad4 !important;
+}
+
+/* Reddit Shadow DOM Input & Search Bar Visibility in Light Mode */
+html.retroweb-active[data-retroweb-mode="light"] faceplate-text-input {
+  background-color: #ffffff !important;
+  border: 1px solid #7f9db9 !important;
+  border-radius: 4px !important;
+}
+html.retroweb-active[data-retroweb-mode="light"] reddit-search-large,
+html.retroweb-active[data-retroweb-mode="light"] faceplate-search-input {
+  background-color: #ffffff !important;
+  border: 1px solid #7f9db9 !important;
+  border-radius: 4px !important;
+  color: #111827 !important;
+}
+
+html.retroweb-active[data-retroweb-mode="dark"],
+html.retroweb-active[data-retroweb-mode="dark"] body,
+html.retroweb-active[data-retroweb-mode="dark"] .theme-light,
+html.retroweb-active[data-retroweb-mode="dark"] shreddit-app,
+html.retroweb-active[data-retroweb-mode="dark"] auth-flow-modal,
+html.retroweb-active[data-retroweb-mode="dark"] faceplate-text-input,
+html.retroweb-active[data-retroweb-mode="dark"] faceplate-search-input,
+html.retroweb-active[data-retroweb-mode="dark"] reddit-search-large,
+html.retroweb-active[data-retroweb-mode="dark"] rpl-modal-card,
+html.retroweb-active[data-retroweb-mode="dark"] rpl-dropdown {
+  color-scheme: dark !important;
+  /* YouTube */
+  --yt-spec-base-background: #151921 !important;
+  --yt-spec-raised-background: #1f2633 !important;
+  --yt-spec-menu-background: #1f2633 !important;
+  --yt-spec-general-background-a: #151921 !important;
+  --yt-spec-general-background-b: #1c222e !important;
+  --yt-spec-text-primary: #e6eef8 !important;
+  --yt-spec-text-secondary: #a8b9d0 !important;
+  /* Reddit */
+  --color-neutral-background: #151921 !important;
+  --color-neutral-background-weak: #1d232f !important;
+  --color-neutral-background-medium: #1a202c !important;
+  --color-neutral-background-strong: #232b39 !important;
+  --color-neutral-background-hover: #293345 !important;
+  --color-neutral-background-selected: #303d52 !important;
+  --color-neutral-background-container: #1b222e !important;
+  --color-neutral-background-container-strong: #222a38 !important;
+  --color-neutral-background-container-hidden: #1b222e !important;
+  --color-neutral-content: #e6eef8 !important;
+  --color-neutral-content-strong: #ffffff !important;
+  --color-neutral-content-weak: #a8b9d0 !important;
+  --color-neutral-content-disabled: #7d8ea6 !important;
+  --color-neutral-border: #46556e !important;
+  --color-neutral-border-weak: #334056 !important;
+  --color-neutral-border-medium: #46556e !important;
+  --color-neutral-border-strong: #5c7091 !important;
+  --color-secondary-background: #1e2532 !important;
+  --color-secondary-background-hover: #2a3447 !important;
+  --color-secondary-background-selected: #334058 !important;
+  --color-secondary-plain-hover: #2a3447 !important;
+  --color-input-secondary-background: #181f2b !important;
+  --color-input-secondary-background-hover: #232c3d !important;
+  --color-interactive-background: #1e2532 !important;
+  --color-interactive-background-hover: #2a3447 !important;
+  --color-interactive-pressed: #334058 !important;
+  --color-button-secondary-background: #222b3a !important;
+  --color-button-secondary-background-hover: #2e3a4f !important;
+  --color-button-secondary-background-active: #394761 !important;
+  --color-button-secondary-text: #e6eef8 !important;
+  --color-button-plain-background-hover: #2a3447 !important;
+  --color-button-plain-text: #e6eef8 !important;
+  --color-field-background: #141922 !important;
+  --color-field-border: #4a5a75 !important;
+  --color-field-text: #e6eef8 !important;
+  --color-tone-1: #e6eef8 !important;
+  --color-tone-2: #a8b9d0 !important;
+  --color-tone-3: #8395ad !important;
+  --color-tone-4: #46556e !important;
+  --color-tone-5: #263042 !important;
+  --color-tone-6: #1c2330 !important;
+  --color-tone-7: #151921 !important;
+  /* GitHub Primer */
+  --bgColor-default: #181e28 !important;
+  --bgColor-muted: #222a38 !important;
+  --bgColor-inset: #131820 !important;
+  --fgColor-default: #e6eef8 !important;
+  --fgColor-muted: #a8b9d0 !important;
+  --borderColor-default: #3c4a61 !important;
+}
+
+/* Explicit YouTube & Reddit app shell containers */
+html.retroweb-active[data-retroweb-mode="light"] ytd-app,
+html.retroweb-active[data-retroweb-mode="light"] #page-manager,
+html.retroweb-active[data-retroweb-mode="light"] ytd-browse,
+html.retroweb-active[data-retroweb-mode="light"] ytd-rich-grid-renderer,
+html.retroweb-active[data-retroweb-mode="light"] ytd-shorts,
+html.retroweb-active[data-retroweb-mode="light"] #shorts-container,
+html.retroweb-active[data-retroweb-mode="light"] #shorts-inner-container,
+html.retroweb-active[data-retroweb-mode="light"] shreddit-app,
+html.retroweb-active[data-retroweb-mode="light"] shreddit-post {
+  background-color: transparent !important;
+  color: #111827 !important;
+}
+
+html.retroweb-active[data-retroweb-mode="light"] shreddit-post {
+  background-color: #ffffff !important;
+  border: 1px solid #b3c6dc !important;
+  border-radius: 5px !important;
+}
+
+/* Dynamic Popups, Account Dropdowns, Modals & YouTube Comments */
+html.retroweb-active[data-retroweb-mode="light"] tp-yt-iron-dropdown,
+html.retroweb-active[data-retroweb-mode="light"] ytd-multi-page-menu-renderer,
+html.retroweb-active[data-retroweb-mode="light"] ytd-multi-page-menu-renderer #container,
+html.retroweb-active[data-retroweb-mode="light"] ytd-active-account-header-renderer,
+html.retroweb-active[data-retroweb-mode="light"] ytd-menu-popup-renderer,
+html.retroweb-active[data-retroweb-mode="light"] ytd-engagement-panel-section-list-renderer,
+html.retroweb-active[data-retroweb-mode="light"] ytd-engagement-panel-section-list-renderer #content,
+html.retroweb-active[data-retroweb-mode="light"] ytd-engagement-panel-title-header-renderer,
+html.retroweb-active[data-retroweb-mode="light"] ytd-comments,
+html.retroweb-active[data-retroweb-mode="light"] ytd-comments #sections,
+html.retroweb-active[data-retroweb-mode="light"] ytd-item-section-renderer,
+html.retroweb-active[data-retroweb-mode="light"] ytd-comment-thread-renderer,
+html.retroweb-active[data-retroweb-mode="light"] ytd-comment-view-model,
+html.retroweb-active[data-retroweb-mode="light"] ytd-comments-header-renderer,
+html.retroweb-active[data-retroweb-mode="light"] ytd-comment-simplebox-renderer,
+html.retroweb-active[data-retroweb-mode="light"] dialog,
+html.retroweb-active[data-retroweb-mode="light"] [aria-modal="true"] {
+  background: #ffffff !important;
+  background-color: #ffffff !important;
+  color: #111827 !important;
+  border-color: #9eb6d1 !important;
+}
+
+html.retroweb-active[data-retroweb-mode="dark"] tp-yt-iron-dropdown,
+html.retroweb-active[data-retroweb-mode="dark"] ytd-multi-page-menu-renderer,
+html.retroweb-active[data-retroweb-mode="dark"] ytd-multi-page-menu-renderer #container,
+html.retroweb-active[data-retroweb-mode="dark"] ytd-active-account-header-renderer,
+html.retroweb-active[data-retroweb-mode="dark"] ytd-menu-popup-renderer,
+html.retroweb-active[data-retroweb-mode="dark"] ytd-engagement-panel-section-list-renderer,
+html.retroweb-active[data-retroweb-mode="dark"] ytd-engagement-panel-section-list-renderer #content,
+html.retroweb-active[data-retroweb-mode="dark"] ytd-engagement-panel-title-header-renderer,
+html.retroweb-active[data-retroweb-mode="dark"] ytd-comments,
+html.retroweb-active[data-retroweb-mode="dark"] ytd-comments #sections,
+html.retroweb-active[data-retroweb-mode="dark"] ytd-item-section-renderer,
+html.retroweb-active[data-retroweb-mode="dark"] ytd-comment-thread-renderer,
+html.retroweb-active[data-retroweb-mode="dark"] ytd-comment-view-model,
+html.retroweb-active[data-retroweb-mode="dark"] ytd-comments-header-renderer,
+html.retroweb-active[data-retroweb-mode="dark"] ytd-comment-simplebox-renderer,
+html.retroweb-active[data-retroweb-mode="dark"] dialog,
+html.retroweb-active[data-retroweb-mode="dark"] [aria-modal="true"] {
+  background: #1b222e !important;
+  background-color: #1b222e !important;
+  color: #e6eef8 !important;
+  border-color: #46556e !important;
+}
+
+html.retroweb-active[data-retroweb-mode="dark"] ytd-app,
+html.retroweb-active[data-retroweb-mode="dark"] #page-manager,
+html.retroweb-active[data-retroweb-mode="dark"] shreddit-app {
+  background-color: transparent !important;
+  color: #e6eef8 !important;
+}
+
+/* ==========================================================================
+   GLOBAL CONTRAST GUARANTEE (Body, Sidebar & Custom Text Elements)
+   ========================================================================== */
+html.retroweb-active[data-retroweb-mode="light"] body,
+html.retroweb-active[data-retroweb-mode="light"] p,
+html.retroweb-active[data-retroweb-mode="light"] li,
+html.retroweb-active[data-retroweb-mode="light"] ul,
+html.retroweb-active[data-retroweb-mode="light"] ol,
+html.retroweb-active[data-retroweb-mode="light"] h1,
+html.retroweb-active[data-retroweb-mode="light"] h2,
+html.retroweb-active[data-retroweb-mode="light"] h3,
+html.retroweb-active[data-retroweb-mode="light"] h4,
+html.retroweb-active[data-retroweb-mode="light"] h5,
+html.retroweb-active[data-retroweb-mode="light"] h6,
+html.retroweb-active[data-retroweb-mode="light"] span,
+html.retroweb-active[data-retroweb-mode="light"] b,
+html.retroweb-active[data-retroweb-mode="light"] strong,
+html.retroweb-active[data-retroweb-mode="light"] em,
+html.retroweb-active[data-retroweb-mode="light"] small,
+html.retroweb-active[data-retroweb-mode="light"] label,
+html.retroweb-active[data-retroweb-mode="light"] td,
+html.retroweb-active[data-retroweb-mode="light"] th,
+html.retroweb-active[data-retroweb-mode="light"] dt,
+html.retroweb-active[data-retroweb-mode="light"] dd,
+html.retroweb-active[data-retroweb-mode="light"] blockquote,
+html.retroweb-active[data-retroweb-mode="light"] figcaption,
+html.retroweb-active[data-retroweb-mode="light"] time,
+html.retroweb-active[data-retroweb-mode="light"] [role="option"],
+html.retroweb-active[data-retroweb-mode="light"] [role="option"] *,
+html.retroweb-active[data-retroweb-mode="light"] yt-formatted-string,
+html.retroweb-active[data-retroweb-mode="light"] [data-rw-surface="sidebar"],
+html.retroweb-active[data-retroweb-mode="light"] [data-rw-surface="sidebar"] *,
+html.retroweb-active[data-retroweb-mode="light"] aside,
+html.retroweb-active[data-retroweb-mode="light"] aside * {
+  color: #111827 !important;
+}
+
+html.retroweb-active[data-retroweb-mode="dark"] body,
+html.retroweb-active[data-retroweb-mode="dark"] p,
+html.retroweb-active[data-retroweb-mode="dark"] li,
+html.retroweb-active[data-retroweb-mode="dark"] ul,
+html.retroweb-active[data-retroweb-mode="dark"] ol,
+html.retroweb-active[data-retroweb-mode="dark"] h1,
+html.retroweb-active[data-retroweb-mode="dark"] h2,
+html.retroweb-active[data-retroweb-mode="dark"] h3,
+html.retroweb-active[data-retroweb-mode="dark"] h4,
+html.retroweb-active[data-retroweb-mode="dark"] h5,
+html.retroweb-active[data-retroweb-mode="dark"] h6,
+html.retroweb-active[data-retroweb-mode="dark"] span,
+html.retroweb-active[data-retroweb-mode="dark"] b,
+html.retroweb-active[data-retroweb-mode="dark"] strong,
+html.retroweb-active[data-retroweb-mode="dark"] em,
+html.retroweb-active[data-retroweb-mode="dark"] small,
+html.retroweb-active[data-retroweb-mode="dark"] label,
+html.retroweb-active[data-retroweb-mode="dark"] td,
+html.retroweb-active[data-retroweb-mode="dark"] th,
+html.retroweb-active[data-retroweb-mode="dark"] dt,
+html.retroweb-active[data-retroweb-mode="dark"] dd,
+html.retroweb-active[data-retroweb-mode="dark"] blockquote,
+html.retroweb-active[data-retroweb-mode="dark"] figcaption,
+html.retroweb-active[data-retroweb-mode="dark"] time,
+html.retroweb-active[data-retroweb-mode="dark"] [role="option"],
+html.retroweb-active[data-retroweb-mode="dark"] [role="option"] *,
+html.retroweb-active[data-retroweb-mode="dark"] yt-formatted-string,
+html.retroweb-active[data-retroweb-mode="dark"] [data-rw-surface="sidebar"],
+html.retroweb-active[data-retroweb-mode="dark"] [data-rw-surface="sidebar"] *,
+html.retroweb-active[data-retroweb-mode="dark"] aside,
+html.retroweb-active[data-retroweb-mode="dark"] aside * {
+  color: #e6eef8 !important;
+}
+
+/* ---------- Auto-Resolution Scaling ---------- */
+html.retroweb-active[data-retroweb-res="compact"] body { font-size: 12px !important; }
+html.retroweb-active[data-retroweb-res="standard"] body { font-size: 13px !important; }
+html.retroweb-active[data-retroweb-res="wide"] body,
+html.retroweb-active[data-retroweb-res="ultrawide"] body {
+  font-size: calc(13px * var(--rw-ui-scale, 1.05)) !important;
+}
+
+html.retroweb-active a:focus-visible,
+html.retroweb-active button:focus-visible,
+html.retroweb-active input:focus-visible {
+  outline: 1px dotted currentColor !important;
+  outline-offset: 1px !important;
+}
+
+/* Era Typography */
+html.retroweb-active[data-retroweb-era="early2000s"] body,
+html.retroweb-active[data-retroweb-era="early2000s"] body :not(svg):not(svg *):not([class*="icon"]):not([class*="Icon"]):not(.material-icons):not(.material-symbols-outlined):not(.fa):not(.fas):not(.far):not(.fab):not(code):not(pre):not(kbd) {
+  font-family: Verdana, Tahoma, Arial, Helvetica, sans-serif !important;
+}
+html.retroweb-active[data-retroweb-era="early2000s"] h1,
+html.retroweb-active[data-retroweb-era="early2000s"] h2 {
+  font-family: Georgia, "Times New Roman", Times, serif !important;
+}
+html.retroweb-active[data-retroweb-era="web20"] body,
+html.retroweb-active[data-retroweb-era="web20"] body :not(svg):not(svg *):not([class*="icon"]):not([class*="Icon"]):not(.material-icons):not(.material-symbols-outlined):not(.fa):not(.fas):not(.far):not(.fab):not(code):not(pre):not(kbd) {
+  font-family: "Lucida Grande", "Trebuchet MS", Tahoma, Verdana, Arial, sans-serif !important;
+}
+html.retroweb-active[data-retroweb-era="aero"] body,
+html.retroweb-active[data-retroweb-era="aero"] body :not(svg):not(svg *):not([class*="icon"]):not([class*="Icon"]):not(.material-icons):not(.material-symbols-outlined):not(.fa):not(.fas):not(.far):not(.fab):not(code):not(pre):not(kbd) {
+  font-family: "Segoe UI", Frutiger, "Trebuchet MS", Tahoma, Arial, sans-serif !important;
+}
+html.retroweb-active code,
+html.retroweb-active pre,
+html.retroweb-active kbd {
+  font-family: "Courier New", Courier, monospace !important;
+}
+
+/* Logo visibility fixes */
+html.retroweb-active svg[data-rw-logo-fix="darken"] {
+  filter: brightness(0.22) contrast(1.25) drop-shadow(1px 1px 0 rgba(255, 255, 255, 0.85)) !important;
+}
+html.retroweb-active svg[data-rw-logo-fix="lighten"] {
+  filter: brightness(0) invert(0.92) drop-shadow(0 1px 2px rgba(0, 0, 0, 0.75)) !important;
+}
+
+/* ==========================================================================
+   OPAQUE DROPDOWNS & AUTOCOMPLETE LISTBOXES
+   ========================================================================== */
+html.retroweb-active[data-retroweb-mode="light"] [role="listbox"],
+html.retroweb-active[data-retroweb-mode="light"] [role="menu"],
+html.retroweb-active[data-retroweb-mode="light"] [data-rw-surface="dropdown"],
+html.retroweb-active[data-retroweb-mode="light"] .aajZCb,
+html.retroweb-active[data-retroweb-mode="light"] .UUbT9 {
+  background: #ffffff !important;
+  color: #111111 !important;
+  border: 1px solid #7f9db9 !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.22) !important;
+  opacity: 1 !important;
+  z-index: 9999 !important;
+}
+
+html.retroweb-active[data-retroweb-mode="dark"] [role="listbox"],
+html.retroweb-active[data-retroweb-mode="dark"] [role="menu"],
+html.retroweb-active[data-retroweb-mode="dark"] [data-rw-surface="dropdown"],
+html.retroweb-active[data-retroweb-mode="dark"] .aajZCb,
+html.retroweb-active[data-retroweb-mode="dark"] .UUbT9 {
+  background: #1b222e !important;
+  color: #e6eef8 !important;
+  border: 1px solid #4a5c78 !important;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.65) !important;
+  opacity: 1 !important;
+  z-index: 9999 !important;
+}
+
+html.retroweb-active[data-retroweb-mode="light"] [role="option"]:hover,
+html.retroweb-active[data-retroweb-mode="light"] [role="option"][aria-selected="true"],
+html.retroweb-active[data-retroweb-mode="light"] [role="menuitem"]:hover,
+html.retroweb-active[data-retroweb-mode="light"] .sbhl {
+  background: #316ac5 !important;
+  color: #ffffff !important;
+}
+html.retroweb-active[data-retroweb-mode="light"] [role="option"]:hover *,
+html.retroweb-active[data-retroweb-mode="light"] [role="option"][aria-selected="true"] *,
+html.retroweb-active[data-retroweb-mode="light"] [role="menuitem"]:hover *,
+html.retroweb-active[data-retroweb-mode="light"] .sbhl * {
+  color: #ffffff !important;
+}
+
+html.retroweb-active[data-retroweb-mode="dark"] [role="option"]:hover,
+html.retroweb-active[data-retroweb-mode="dark"] [role="option"][aria-selected="true"],
+html.retroweb-active[data-retroweb-mode="dark"] [role="menuitem"]:hover,
+html.retroweb-active[data-retroweb-mode="dark"] .sbhl {
+  background: #235aa6 !important;
+  color: #ffffff !important;
+}
+html.retroweb-active[data-retroweb-mode="dark"] [role="option"]:hover *,
+html.retroweb-active[data-retroweb-mode="dark"] [role="option"][aria-selected="true"] *,
+html.retroweb-active[data-retroweb-mode="dark"] [role="menuitem"]:hover *,
+html.retroweb-active[data-retroweb-mode="dark"] .sbhl * {
+  color: #ffffff !important;
+}
+
+html.retroweb-active [role="listbox"] button,
+html.retroweb-active [role="listbox"] [role="button"],
+html.retroweb-active [role="menu"] button,
+html.retroweb-active [role="menu"] [role="button"],
+html.retroweb-active [data-rw-surface="dropdown"] button,
+html.retroweb-active [data-rw-surface="dropdown"] [role="button"] {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  text-shadow: none !important;
+  min-height: 0 !important;
+  padding: 2px 6px !important;
+}
+
+/* ==========================================================================
+   TABLE HEADERS
+   ========================================================================== */
+html.retroweb-active[data-retroweb-mode="light"] thead,
+html.retroweb-active[data-retroweb-mode="light"] thead tr,
+html.retroweb-active[data-retroweb-mode="light"] th,
+html.retroweb-active[data-retroweb-mode="light"] [data-rw-surface="tablehead"] {
+  background: linear-gradient(180deg, #eef4fb 0%, #d4e1f0 100%) !important;
+  color: #102a43 !important;
+  border-color: #a3bad4 !important;
+}
+
+html.retroweb-active[data-retroweb-mode="dark"] thead,
+html.retroweb-active[data-retroweb-mode="dark"] thead tr,
+html.retroweb-active[data-retroweb-mode="dark"] th,
+html.retroweb-active[data-retroweb-mode="dark"] [data-rw-surface="tablehead"] {
+  background: linear-gradient(180deg, #2d3748 0%, #1d2430 100%) !important;
+  color: #e6eef8 !important;
+  border-color: #46556e !important;
+}
+
+/* ==========================================================================
+   1A & 1B. EARLY 2000s (2000–2004 CLASSIC) — LIGHT & DARK
+   ========================================================================== */
+html.retroweb-active[data-retroweb-era="early2000s"][data-retroweb-mode="light"],
+html.retroweb-active[data-retroweb-era="early2000s"][data-retroweb-mode="light"] body {
+  background-color: #ece9d8 !important;
+}
+html.retroweb-active[data-retroweb-era="early2000s"][data-retroweb-mode="light"][data-retroweb-texture="on"] body {
+  background-image:
+    linear-gradient(90deg, rgba(128, 128, 128, 0.06) 1px, transparent 1px),
+    linear-gradient(180deg, rgba(128, 128, 128, 0.06) 1px, transparent 1px) !important;
+  background-size: 16px 16px !important;
+}
+html.retroweb-active[data-retroweb-era="early2000s"] * {
+  border-radius: 0 !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  transition: none !important;
+}
+html.retroweb-active[data-retroweb-era="early2000s"][data-retroweb-mode="light"] header,
+html.retroweb-active[data-retroweb-era="early2000s"][data-retroweb-mode="light"] [data-rw-surface="topbar"] {
+  background: linear-gradient(90deg, #0a246a 0%, #3a6ea5 55%, #a6caf0 100%) !important;
+  border-bottom: 2px solid #404040 !important;
+  box-shadow: inset 0 1px 0 #ffffff !important;
+}
+html.retroweb-active[data-retroweb-era="early2000s"][data-retroweb-mode="light"] aside,
+html.retroweb-active[data-retroweb-era="early2000s"][data-retroweb-mode="light"] [role="complementary"],
+html.retroweb-active[data-retroweb-era="early2000s"][data-retroweb-mode="light"] [data-rw-surface="sidebar"] {
+  background: #d4d0c8 !important;
+  border-right: 2px solid #808080 !important;
+}
+html.retroweb-active[data-retroweb-era="early2000s"][data-retroweb-mode="light"] footer,
+html.retroweb-active[data-retroweb-era="early2000s"][data-retroweb-mode="light"] [role="contentinfo"],
+html.retroweb-active[data-retroweb-era="early2000s"][data-retroweb-mode="light"] [data-rw-surface="footer"] {
+  background: #d4d0c8 !important;
+  border-top: 2px solid #808080 !important;
+}
+html.retroweb-active[data-retroweb-era="early2000s"][data-retroweb-mode="light"] [data-rw-surface="panel"],
+html.retroweb-active[data-retroweb-era="early2000s"][data-retroweb-mode="light"] article,
+html.retroweb-active[data-retroweb-era="early2000s"][data-retroweb-mode="light"] [role="dialog"] {
+  background: #ffffff !important;
+  border: 1px solid #808080 !important;
+}
+html.retroweb-active[data-retroweb-era="early2000s"][data-retroweb-mode="light"] [data-rw-surface="searchbar"],
+html.retroweb-active[data-retroweb-era="early2000s"][data-retroweb-mode="light"] [role="search"] {
+  background: #ffffff !important;
+  border-top: 2px solid #808080 !important;
+  border-left: 2px solid #808080 !important;
+  border-right: 2px solid #dfdfdf !important;
+  border-bottom: 2px solid #dfdfdf !important;
+}
+html.retroweb-active[data-retroweb-era="early2000s"][data-retroweb-mode="light"][data-retroweb-controls="on"] button:not([role="listbox"] button):not([role="menu"] button),
+html.retroweb-active[data-retroweb-era="early2000s"][data-retroweb-mode="light"][data-retroweb-controls="on"] input[type="button"],
+html.retroweb-active[data-retroweb-era="early2000s"][data-retroweb-mode="light"][data-retroweb-controls="on"] input[type="submit"],
+html.retroweb-active[data-retroweb-era="early2000s"][data-retroweb-mode="light"][data-retroweb-controls="on"] [role="button"]:not([role="listbox"] [role="button"]):not([role="menu"] [role="button"]),
+html.retroweb-active[data-retroweb-era="early2000s"][data-retroweb-mode="light"][data-retroweb-controls="on"] [data-rw-surface="chip"] {
+  background: #d4d0c8 !important;
+  color: #000000 !important;
+  border-top: 2px solid #ffffff !important;
+  border-left: 2px solid #ffffff !important;
+  border-right: 2px solid #404040 !important;
+  border-bottom: 2px solid #404040 !important;
+  box-shadow: none !important;
+}
+
+html.retroweb-active[data-retroweb-era="early2000s"][data-retroweb-mode="dark"],
+html.retroweb-active[data-retroweb-era="early2000s"][data-retroweb-mode="dark"] body {
+  background-color: #16191f !important;
+}
+html.retroweb-active[data-retroweb-era="early2000s"][data-retroweb-mode="dark"] header,
+html.retroweb-active[data-retroweb-era="early2000s"][data-retroweb-mode="dark"] [data-rw-surface="topbar"] {
+  background: linear-gradient(90deg, #1b2838 0%, #2a3f5a 60%, #1d2b3a 100%) !important;
+  border-bottom: 2px solid #090c10 !important;
+}
+html.retroweb-active[data-retroweb-era="early2000s"][data-retroweb-mode="dark"] aside,
+html.retroweb-active[data-retroweb-era="early2000s"][data-retroweb-mode="dark"] [data-rw-surface="sidebar"] {
+  background: #20252e !important;
+  border-right: 2px solid #0b0d11 !important;
+}
+html.retroweb-active[data-retroweb-era="early2000s"][data-retroweb-mode="dark"] footer,
+html.retroweb-active[data-retroweb-era="early2000s"][data-retroweb-mode="dark"] [data-rw-surface="footer"] {
+  background: #1f242d !important;
+  border-top: 2px solid #3a4352 !important;
+}
+html.retroweb-active[data-retroweb-era="early2000s"][data-retroweb-mode="dark"] [data-rw-surface="panel"],
+html.retroweb-active[data-retroweb-era="early2000s"][data-retroweb-mode="dark"] article,
+html.retroweb-active[data-retroweb-era="early2000s"][data-retroweb-mode="dark"] [role="dialog"] {
+  background: #222731 !important;
+  border: 1px solid #3e4756 !important;
+}
+html.retroweb-active[data-retroweb-era="early2000s"][data-retroweb-mode="dark"] [data-rw-surface="searchbar"],
+html.retroweb-active[data-retroweb-era="early2000s"][data-retroweb-mode="dark"] [role="search"] {
+  background: #0f1217 !important;
+  border-top: 2px solid #07090b !important;
+  border-left: 2px solid #07090b !important;
+  border-right: 2px solid #475263 !important;
+  border-bottom: 2px solid #475263 !important;
+}
+html.retroweb-active[data-retroweb-era="early2000s"][data-retroweb-mode="dark"][data-retroweb-controls="on"] button:not([role="listbox"] button):not([role="menu"] button),
+html.retroweb-active[data-retroweb-era="early2000s"][data-retroweb-mode="dark"][data-retroweb-controls="on"] input[type="button"],
+html.retroweb-active[data-retroweb-era="early2000s"][data-retroweb-mode="dark"][data-retroweb-controls="on"] input[type="submit"],
+html.retroweb-active[data-retroweb-era="early2000s"][data-retroweb-mode="dark"][data-retroweb-controls="on"] [role="button"]:not([role="listbox"] [role="button"]):not([role="menu"] [role="button"]),
+html.retroweb-active[data-retroweb-era="early2000s"][data-retroweb-mode="dark"][data-retroweb-controls="on"] [data-rw-surface="chip"] {
+  background: #2f3642 !important;
+  color: #e6f2ff !important;
+  border-top: 2px solid #525e73 !important;
+  border-left: 2px solid #525e73 !important;
+  border-right: 2px solid #101318 !important;
+  border-bottom: 2px solid #101318 !important;
+}
+
+/* ==========================================================================
+   2A & 2B. WEB 2.0 (2005–2008) — LIGHT & DARK
+   ========================================================================== */
+html.retroweb-active[data-retroweb-era="web20"][data-retroweb-mode="light"],
+html.retroweb-active[data-retroweb-era="web20"][data-retroweb-mode="light"] body {
+  background-color: #e9eff6 !important;
+}
+html.retroweb-active[data-retroweb-era="web20"][data-retroweb-mode="light"][data-retroweb-texture="on"] body {
+  background-image:
+    repeating-linear-gradient(-45deg, rgba(56, 117, 196, 0.035), rgba(56, 117, 196, 0.035) 6px, transparent 6px, transparent 12px),
+    linear-gradient(180deg, #d7e4f4 0%, #eef3f9 240px, #f4f7fb 100%) !important;
+}
+html.retroweb-active[data-retroweb-era="web20"][data-retroweb-mode="light"] header,
+html.retroweb-active[data-retroweb-era="web20"][data-retroweb-mode="light"] [data-rw-surface="topbar"] {
+  background: linear-gradient(180deg, #62a4e8 0%, #3a79c9 49%, #235ead 51%, #387cd0 100%) !important;
+  border-bottom: 1px solid #1b4682 !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.65), 0 2px 5px rgba(0, 0, 0, 0.22) !important;
+}
+html.retroweb-active[data-retroweb-era="web20"][data-retroweb-mode="light"] aside,
+html.retroweb-active[data-retroweb-era="web20"][data-retroweb-mode="light"] [role="complementary"],
+html.retroweb-active[data-retroweb-era="web20"][data-retroweb-mode="light"] [data-rw-surface="sidebar"] {
+  background: linear-gradient(180deg, #ebf2fa 0%, #d5e2f2 100%) !important;
+  border-right: 1px solid #9eb6d1 !important;
+  box-shadow: inset -1px 0 0 rgba(255, 255, 255, 0.85) !important;
+}
+html.retroweb-active[data-retroweb-era="web20"][data-retroweb-mode="light"] footer,
+html.retroweb-active[data-retroweb-era="web20"][data-retroweb-mode="light"] [role="contentinfo"],
+html.retroweb-active[data-retroweb-era="web20"][data-retroweb-mode="light"] [data-rw-surface="footer"] {
+  background: linear-gradient(180deg, #edf2f8 0%, #d4e0ee 100%) !important;
+  border-top: 1px solid #9eb6d1 !important;
+}
+html.retroweb-active[data-retroweb-era="web20"][data-retroweb-mode="light"] [data-rw-surface="panel"],
+html.retroweb-active[data-retroweb-era="web20"][data-retroweb-mode="light"] article,
+html.retroweb-active[data-retroweb-era="web20"][data-retroweb-mode="light"] [role="dialog"] {
+  background: #ffffff !important;
+  border: 1px solid #b3c6dc !important;
+  border-radius: 6px !important;
+  box-shadow: 0 2px 6px rgba(24, 54, 94, 0.12), inset 0 1px 0 #ffffff !important;
+}
+html.retroweb-active[data-retroweb-era="web20"][data-retroweb-mode="light"] [data-rw-surface="searchbar"],
+html.retroweb-active[data-retroweb-era="web20"][data-retroweb-mode="light"] [role="search"] {
+  background: #ffffff !important;
+  border: 1px solid #7f9db9 !important;
+  border-radius: 5px !important;
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.14), 0 1px 0 #ffffff !important;
+}
+html.retroweb-active[data-retroweb-era="web20"][data-retroweb-mode="light"][data-retroweb-controls="on"] button:not([role="listbox"] button):not([role="menu"] button),
+html.retroweb-active[data-retroweb-era="web20"][data-retroweb-mode="light"][data-retroweb-controls="on"] input[type="button"],
+html.retroweb-active[data-retroweb-era="web20"][data-retroweb-mode="light"][data-retroweb-controls="on"] input[type="submit"],
+html.retroweb-active[data-retroweb-era="web20"][data-retroweb-mode="light"][data-retroweb-controls="on"] [role="button"]:not([role="listbox"] [role="button"]):not([role="menu"] [role="button"]),
+html.retroweb-active[data-retroweb-era="web20"][data-retroweb-mode="light"][data-retroweb-controls="on"] [data-rw-surface="chip"] {
+  background: linear-gradient(180deg, #ffffff 0%, #e7eff8 49%, #cfe0f2 51%, #e6f0fa 100%) !important;
+  color: #102a43 !important;
+  border: 1px solid #7f9db9 !important;
+  border-radius: 5px !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.95), 0 1px 2px rgba(0, 0, 0, 0.16) !important;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.9) !important;
+}
+
+html.retroweb-active[data-retroweb-era="web20"][data-retroweb-mode="dark"],
+html.retroweb-active[data-retroweb-era="web20"][data-retroweb-mode="dark"] body {
+  background-color: #151921 !important;
+}
+html.retroweb-active[data-retroweb-era="web20"][data-retroweb-mode="dark"][data-retroweb-texture="on"] body {
+  background-image:
+    repeating-linear-gradient(-45deg, rgba(255, 255, 255, 0.025), rgba(255, 255, 255, 0.025) 5px, transparent 5px, transparent 10px),
+    linear-gradient(180deg, #1b2230 0%, #141820 300px, #11151c 100%) !important;
+}
+html.retroweb-active[data-retroweb-era="web20"][data-retroweb-mode="dark"] header,
+html.retroweb-active[data-retroweb-era="web20"][data-retroweb-mode="dark"] [data-rw-surface="topbar"] {
+  background: linear-gradient(180deg, #3c4758 0%, #27303d 49%, #19202a 51%, #232c39 100%) !important;
+  border-bottom: 1px solid #0b0e13 !important;
+}
+html.retroweb-active[data-retroweb-era="web20"][data-retroweb-mode="dark"] aside,
+html.retroweb-active[data-retroweb-era="web20"][data-retroweb-mode="dark"] [data-rw-surface="sidebar"] {
+  background: linear-gradient(180deg, #222936 0%, #181d26 100%) !important;
+  border-right: 1px solid #354154 !important;
+}
+html.retroweb-active[data-retroweb-era="web20"][data-retroweb-mode="dark"] footer,
+html.retroweb-active[data-retroweb-era="web20"][data-retroweb-mode="dark"] [data-rw-surface="footer"] {
+  background: linear-gradient(180deg, #252d3b 0%, #171c25 100%) !important;
+  border-top: 1px solid #3a475c !important;
+}
+html.retroweb-active[data-retroweb-era="web20"][data-retroweb-mode="dark"] [data-rw-surface="panel"],
+html.retroweb-active[data-retroweb-era="web20"][data-retroweb-mode="dark"] article,
+html.retroweb-active[data-retroweb-era="web20"][data-retroweb-mode="dark"] [role="dialog"] {
+  background: linear-gradient(180deg, #232a37 0%, #1c222d 100%) !important;
+  border: 1px solid #3a4659 !important;
+  border-radius: 6px !important;
+}
+html.retroweb-active[data-retroweb-era="web20"][data-retroweb-mode="dark"] [data-rw-surface="searchbar"],
+html.retroweb-active[data-retroweb-era="web20"][data-retroweb-mode="dark"] [role="search"] {
+  background: #10141c !important;
+  border: 1px solid #495a73 !important;
+  border-radius: 5px !important;
+}
+html.retroweb-active[data-retroweb-era="web20"][data-retroweb-mode="dark"][data-retroweb-controls="on"] button:not([role="listbox"] button):not([role="menu"] button),
+html.retroweb-active[data-retroweb-era="web20"][data-retroweb-mode="dark"][data-retroweb-controls="on"] input[type="button"],
+html.retroweb-active[data-retroweb-era="web20"][data-retroweb-mode="dark"][data-retroweb-controls="on"] input[type="submit"],
+html.retroweb-active[data-retroweb-era="web20"][data-retroweb-mode="dark"][data-retroweb-controls="on"] [role="button"]:not([role="listbox"] [role="button"]):not([role="menu"] [role="button"]),
+html.retroweb-active[data-retroweb-era="web20"][data-retroweb-mode="dark"][data-retroweb-controls="on"] [data-rw-surface="chip"] {
+  background: linear-gradient(180deg, #434f63 0%, #2e3747 49%, #1f2633 51%, #2a3342 100%) !important;
+  color: #eef6ff !important;
+  border: 1px solid #566782 !important;
+  border-radius: 5px !important;
+  text-shadow: 0 -1px 0 rgba(0, 0, 0, 0.7) !important;
+}
+
+/* ==========================================================================
+   3A & 3B. FRUTIGER AERO (2007–2010 VISTA GLASS) — LIGHT & DARK
+   ========================================================================== */
+html.retroweb-active[data-retroweb-era="aero"][data-retroweb-mode="light"],
+html.retroweb-active[data-retroweb-era="aero"][data-retroweb-mode="light"] body {
+  background: linear-gradient(180deg, #b8e4fa 0%, #dcf2fd 280px, #eef8fe 100%) !important;
+}
+html.retroweb-active[data-retroweb-era="aero"][data-retroweb-mode="light"] header,
+html.retroweb-active[data-retroweb-era="aero"][data-retroweb-mode="light"] [data-rw-surface="topbar"] {
+  background: linear-gradient(180deg, #74c4f4 0%, #3d9de0 49%, #237ec4 51%, #49ace8 100%) !important;
+  border-bottom: 1px solid #1e6aa8 !important;
+}
+html.retroweb-active[data-retroweb-era="aero"][data-retroweb-mode="light"] aside,
+html.retroweb-active[data-retroweb-era="aero"][data-retroweb-mode="light"] [data-rw-surface="sidebar"] {
+  background: linear-gradient(180deg, #f2faff 0%, #d7effc 100%) !important;
+  border-right: 1px solid #7bbce2 !important;
+}
+html.retroweb-active[data-retroweb-era="aero"][data-retroweb-mode="light"] footer,
+html.retroweb-active[data-retroweb-era="aero"][data-retroweb-mode="light"] [data-rw-surface="footer"] {
+  background: linear-gradient(180deg, #ebf7ff 0%, #c6e6fa 100%) !important;
+  border-top: 1px solid #88c2e6 !important;
+}
+html.retroweb-active[data-retroweb-era="aero"][data-retroweb-mode="light"] [data-rw-surface="panel"],
+html.retroweb-active[data-retroweb-era="aero"][data-retroweb-mode="light"] article,
+html.retroweb-active[data-retroweb-era="aero"][data-retroweb-mode="light"] [role="dialog"] {
+  background: #ffffff !important;
+  border: 1px solid #7dc3eb !important;
+  border-radius: 10px !important;
+}
+html.retroweb-active[data-retroweb-era="aero"][data-retroweb-mode="light"] [data-rw-surface="searchbar"],
+html.retroweb-active[data-retroweb-era="aero"][data-retroweb-mode="light"] [role="search"] {
+  background: #ffffff !important;
+  border: 1px solid #6ab4e2 !important;
+  border-radius: 10px !important;
+}
+html.retroweb-active[data-retroweb-era="aero"][data-retroweb-mode="light"][data-retroweb-controls="on"] button:not([role="listbox"] button):not([role="menu"] button),
+html.retroweb-active[data-retroweb-era="aero"][data-retroweb-mode="light"][data-retroweb-controls="on"] input[type="button"],
+html.retroweb-active[data-retroweb-era="aero"][data-retroweb-mode="light"][data-retroweb-controls="on"] input[type="submit"],
+html.retroweb-active[data-retroweb-era="aero"][data-retroweb-mode="light"][data-retroweb-controls="on"] [role="button"]:not([role="listbox"] [role="button"]):not([role="menu"] [role="button"]),
+html.retroweb-active[data-retroweb-era="aero"][data-retroweb-mode="light"][data-retroweb-controls="on"] [data-rw-surface="chip"] {
+  background: linear-gradient(180deg, #ffffff 0%, #dcf2ff 48%, #b3e0fc 52%, #d4effe 100%) !important;
+  color: #0d3b54 !important;
+  border: 1px solid #5aa8d8 !important;
+  border-radius: 9px !important;
+}
+
+html.retroweb-active[data-retroweb-era="aero"][data-retroweb-mode="dark"],
+html.retroweb-active[data-retroweb-era="aero"][data-retroweb-mode="dark"] body {
+  background: linear-gradient(180deg, #0b1929 0%, #0d1622 320px, #090e16 100%) !important;
+}
+html.retroweb-active[data-retroweb-era="aero"][data-retroweb-mode="dark"] header,
+html.retroweb-active[data-retroweb-era="aero"][data-retroweb-mode="dark"] [data-rw-surface="topbar"] {
+  background: linear-gradient(180deg, rgba(95, 120, 145, 0.72) 0%, rgba(30, 42, 56, 0.95) 49%, rgba(10, 15, 22, 0.98) 51%, rgba(22, 34, 48, 0.96) 100%) !important;
+  border-bottom: 1px solid rgba(125, 211, 252, 0.35) !important;
+}
+html.retroweb-active[data-retroweb-era="aero"][data-retroweb-mode="dark"] aside,
+html.retroweb-active[data-retroweb-era="aero"][data-retroweb-mode="dark"] [data-rw-surface="sidebar"] {
+  background: linear-gradient(180deg, #162230 0%, #0c121c 100%) !important;
+  border-right: 1px solid rgba(96, 176, 224, 0.35) !important;
+}
+html.retroweb-active[data-retroweb-era="aero"][data-retroweb-mode="dark"] footer,
+html.retroweb-active[data-retroweb-era="aero"][data-retroweb-mode="dark"] [data-rw-surface="footer"] {
+  background: linear-gradient(180deg, #243446 0%, #0c121a 100%) !important;
+  border-top: 1px solid rgba(125, 211, 252, 0.32) !important;
+}
+html.retroweb-active[data-retroweb-era="aero"][data-retroweb-mode="dark"] [data-rw-surface="panel"],
+html.retroweb-active[data-retroweb-era="aero"][data-retroweb-mode="dark"] article,
+html.retroweb-active[data-retroweb-era="aero"][data-retroweb-mode="dark"] [role="dialog"] {
+  background: linear-gradient(180deg, #1c2a3a 0%, #0f1722 100%) !important;
+  border: 1px solid rgba(110, 195, 245, 0.32) !important;
+  border-radius: 10px !important;
+}
+html.retroweb-active[data-retroweb-era="aero"][data-retroweb-mode="dark"] [data-rw-surface="searchbar"],
+html.retroweb-active[data-retroweb-era="aero"][data-retroweb-mode="dark"] [role="search"] {
+  background: #090f18 !important;
+  border: 1px solid rgba(102, 198, 255, 0.5) !important;
+  border-radius: 10px !important;
+}
+html.retroweb-active[data-retroweb-era="aero"][data-retroweb-mode="dark"][data-retroweb-controls="on"] button:not([role="listbox"] button):not([role="menu"] button),
+html.retroweb-active[data-retroweb-era="aero"][data-retroweb-mode="dark"][data-retroweb-controls="on"] input[type="button"],
+html.retroweb-active[data-retroweb-era="aero"][data-retroweb-mode="dark"][data-retroweb-controls="on"] input[type="submit"],
+html.retroweb-active[data-retroweb-era="aero"][data-retroweb-mode="dark"][data-retroweb-controls="on"] [role="button"]:not([role="listbox"] [role="button"]):not([role="menu"] [role="button"]),
+html.retroweb-active[data-retroweb-era="aero"][data-retroweb-mode="dark"][data-retroweb-controls="on"] [data-rw-surface="chip"] {
+  background: linear-gradient(180deg, #4b6d8f 0%, #2c4866 48%, #101e30 52%, #203e5c 100%) !important;
+  color: #eef8ff !important;
+  border: 1px solid rgba(125, 211, 252, 0.5) !important;
+  border-radius: 9px !important;
+}
+
+/* Shared searchbar, text inputs, caret & placeholder contrast */
+html.retroweb-active [data-rw-surface="searchbar"] input,
+html.retroweb-active [data-rw-surface="searchbar"] textarea {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+html.retroweb-active[data-retroweb-mode="light"] input[type="text"],
+html.retroweb-active[data-retroweb-mode="light"] input[type="search"],
+html.retroweb-active[data-retroweb-mode="light"] input[type="email"],
+html.retroweb-active[data-retroweb-mode="light"] input[type="password"],
+html.retroweb-active[data-retroweb-mode="light"] textarea,
+html.retroweb-active[data-retroweb-mode="light"] select {
+  background: #ffffff !important;
+  color: #111111 !important;
+  caret-color: #000000 !important;
+  border: 1px solid #7f9db9 !important;
+}
+html.retroweb-active[data-retroweb-mode="light"] input::placeholder,
+html.retroweb-active[data-retroweb-mode="light"] textarea::placeholder {
+  color: #6b7280 !important;
+}
+html.retroweb-active[data-retroweb-mode="dark"] input[type="text"],
+html.retroweb-active[data-retroweb-mode="dark"] input[type="search"],
+html.retroweb-active[data-retroweb-mode="dark"] input[type="email"],
+html.retroweb-active[data-retroweb-mode="dark"] input[type="password"],
+html.retroweb-active[data-retroweb-mode="dark"] textarea,
+html.retroweb-active[data-retroweb-mode="dark"] select {
+  background: #10141c !important;
+  color: #eef6ff !important;
+  caret-color: #58d5ff !important;
+  border: 1px solid #4a5b75 !important;
+}
+html.retroweb-active[data-retroweb-mode="dark"] input::placeholder,
+html.retroweb-active[data-retroweb-mode="dark"] textarea::placeholder {
+  color: #8b9bb4 !important;
+}
+
+/* ==========================================================================
+   CLASSIC LINKS
+   ========================================================================== */
+html.retroweb-active[data-retroweb-mode="light"][data-retroweb-links="on"] a:link,
+html.retroweb-active[data-retroweb-mode="light"][data-retroweb-links="on"] a:link yt-formatted-string {
+  color: #0000ee !important;
+  text-decoration: underline !important;
+}
+html.retroweb-active[data-retroweb-mode="light"][data-retroweb-links="on"] a:visited {
+  color: #551a8b !important;
+}
+html.retroweb-active[data-retroweb-mode="light"][data-retroweb-links="on"] a:hover {
+  color: #cc0000 !important;
+}
+html.retroweb-active[data-retroweb-mode="dark"][data-retroweb-links="on"] a:link,
+html.retroweb-active[data-retroweb-mode="dark"][data-retroweb-links="on"] a:link yt-formatted-string {
+  color: #58d5ff !important;
+  text-decoration: underline !important;
+}
+html.retroweb-active[data-retroweb-mode="dark"][data-retroweb-links="on"] a:visited {
+  color: #c59bff !important;
+}
+html.retroweb-active[data-retroweb-mode="dark"][data-retroweb-links="on"] a:hover {
+  color: #ffbe42 !important;
+}
+
+/* ==========================================================================
+   HEADER WHITE-TEXT & LIGHT-BUTTON DARK-INK GUARANTEES
+   ========================================================================== */
+html.retroweb-active[data-retroweb-mode][data-retroweb-links] header,
+html.retroweb-active[data-retroweb-mode][data-retroweb-links] header *:not(button):not(button *):not([role="button"]):not([role="button"] *):not([data-rw-surface="chip"]):not([data-rw-surface="chip"] *):not([data-rw-surface="searchbar"]):not([data-rw-surface="searchbar"] *):not(input):not(textarea):not(select),
+html.retroweb-active[data-retroweb-mode][data-retroweb-links] [data-rw-surface="topbar"],
+html.retroweb-active[data-retroweb-mode][data-retroweb-links] [data-rw-surface="topbar"] *:not(button):not(button *):not([role="button"]):not([role="button"] *):not([data-rw-surface="chip"]):not([data-rw-surface="chip"] *):not([data-rw-surface="searchbar"]):not([data-rw-surface="searchbar"] *):not(input):not(textarea):not(select) {
+  color: #ffffff !important;
+  text-shadow: 0 -1px 0 rgba(0, 0, 0, 0.5) !important;
+}
+
+html.retroweb-active[data-retroweb-mode="light"][data-retroweb-controls="on"] button,
+html.retroweb-active[data-retroweb-mode="light"][data-retroweb-controls="on"] button *,
+html.retroweb-active[data-retroweb-mode="light"][data-retroweb-controls="on"] [role="button"],
+html.retroweb-active[data-retroweb-mode="light"][data-retroweb-controls="on"] [role="button"] *,
+html.retroweb-active[data-retroweb-mode="light"][data-retroweb-controls="on"] [data-rw-surface="chip"],
+html.retroweb-active[data-retroweb-mode="light"][data-retroweb-controls="on"] [data-rw-surface="chip"] * {
+  color: #102a43 !important;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.85) !important;
+}
+
+html.retroweb-active[data-retroweb-mode="light"][data-retroweb-controls="on"] button svg,
+html.retroweb-active[data-retroweb-mode="light"][data-retroweb-controls="on"] [role="button"] svg,
+html.retroweb-active[data-retroweb-mode="light"][data-retroweb-controls="on"] [data-rw-surface="chip"] svg {
+  color: #102a43 !important;
+}
+html.retroweb-active[data-retroweb-mode="light"][data-retroweb-controls="on"] button svg path:not([fill="none"]),
+html.retroweb-active[data-retroweb-mode="light"][data-retroweb-controls="on"] [role="button"] svg path:not([fill="none"]),
+html.retroweb-active[data-retroweb-mode="light"][data-retroweb-controls="on"] .ytp-chrome-controls button svg path,
+html.retroweb-active[data-retroweb-mode="light"][data-retroweb-controls="on"] .ytp-chrome-controls button svg polygon,
+html.retroweb-active[data-retroweb-mode="light"][data-retroweb-controls="on"] .ytp-chrome-controls button svg rect {
+  fill: #102a43 !important;
+}
+html.retroweb-active[data-retroweb-mode="light"][data-retroweb-controls="on"] button svg [stroke="#fff"],
+html.retroweb-active[data-retroweb-mode="light"][data-retroweb-controls="on"] button svg [stroke="#ffffff"],
+html.retroweb-active[data-retroweb-mode="light"][data-retroweb-controls="on"] button svg [stroke="white"],
+html.retroweb-active[data-retroweb-mode="light"][data-retroweb-controls="on"] button svg [stroke="currentColor"] {
+  stroke: #102a43 !important;
+}
+
+/* Keep Shorts video overlay text crisp white with drop-shadow */
+html.retroweb-active[data-retroweb-mode="light"] ytd-reel-player-overlay-renderer #overlay *:not(button):not(button *):not([role="button"]):not([role="button"] *),
+html.retroweb-active[data-retroweb-mode="light"] .ytReelMetapanelViewModelHost *:not(button):not(button *):not([role="button"]):not([role="button"] *),
+html.retroweb-active[data-retroweb-mode="light"] .ytReelMultiFormatLinkViewModelHost *:not(button):not(button *),
+html.retroweb-active[data-retroweb-mode="light"] reel-player-header-renderer *:not(button):not(button *) {
+  color: #ffffff !important;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.95), 0 0 6px rgba(0, 0, 0, 0.75) !important;
+}
+
+/* ==========================================================================
+   SCROLLBARS, CRT OVERLAY, STATUS BAR & PRINT SAFETY
+   ========================================================================== */
+html.retroweb-active[data-retroweb-scrollbars="on"]::-webkit-scrollbar,
+html.retroweb-active[data-retroweb-scrollbars="on"] *::-webkit-scrollbar {
+  width: 16px !important;
+  height: 16px !important;
+}
+html.retroweb-active[data-retroweb-mode="light"][data-retroweb-scrollbars="on"]::-webkit-scrollbar-track,
+html.retroweb-active[data-retroweb-mode="light"][data-retroweb-scrollbars="on"] *::-webkit-scrollbar-track {
+  background: #e8e6df !important;
+  border-left: 1px solid #c0bdb4 !important;
+}
+html.retroweb-active[data-retroweb-mode="light"][data-retroweb-scrollbars="on"]::-webkit-scrollbar-thumb,
+html.retroweb-active[data-retroweb-mode="light"][data-retroweb-scrollbars="on"] *::-webkit-scrollbar-thumb {
+  background: #d4d0c8 !important;
+  border-top: 2px solid #ffffff !important;
+  border-left: 2px solid #ffffff !important;
+  border-right: 2px solid #404040 !important;
+  border-bottom: 2px solid #404040 !important;
+}
+html.retroweb-active[data-retroweb-mode="dark"][data-retroweb-scrollbars="on"]::-webkit-scrollbar-track,
+html.retroweb-active[data-retroweb-mode="dark"][data-retroweb-scrollbars="on"] *::-webkit-scrollbar-track {
+  background: #12161d !important;
+  border-left: 1px solid #2a3342 !important;
+}
+html.retroweb-active[data-retroweb-mode="dark"][data-retroweb-scrollbars="on"]::-webkit-scrollbar-thumb,
+html.retroweb-active[data-retroweb-mode="dark"][data-retroweb-scrollbars="on"] *::-webkit-scrollbar-thumb {
+  background: #333d4f !important;
+  border-top: 2px solid #596985 !important;
+  border-left: 2px solid #596985 !important;
+  border-right: 2px solid #0d1016 !important;
+  border-bottom: 2px solid #0d1016 !important;
+}
+
+#retroweb-2000s-crt {
+  position: fixed !important;
+  inset: 0 !important;
+  z-index: 2147483645 !important;
+  pointer-events: none !important;
+  background:
+    repeating-linear-gradient(0deg, rgba(0, 0, 0, 0.055) 0px, rgba(0, 0, 0, 0.055) 1px, transparent 1px, transparent 3px),
+    radial-gradient(ellipse at center, transparent 62%, rgba(0, 0, 0, 0.14) 100%) !important;
+}
+
+html.retroweb-active[data-retroweb-statusbar="on"] body { padding-bottom: 30px !important; }
+
+#retroweb-2000s-statusbar {
+  position: fixed !important;
+  left: 0 !important;
+  right: 0 !important;
+  bottom: 0 !important;
+  z-index: 2147483646 !important;
+  height: 26px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  padding: 0 6px !important;
+  font-family: Tahoma, Verdana, Arial, sans-serif !important;
+  font-size: 11px !important;
+  box-sizing: border-box !important;
+}
+html.retroweb-active[data-retroweb-mode="light"] #retroweb-2000s-statusbar {
+  background: #d4d0c8 !important;
+  border-top: 2px solid #ffffff !important;
+  outline: 1px solid #808080 !important;
+  color: #000000 !important;
+}
+html.retroweb-active[data-retroweb-mode="dark"] #retroweb-2000s-statusbar {
+  background: linear-gradient(180deg, #2b3342 0%, #1b212c 100%) !important;
+  border-top: 1px solid #4f5f78 !important;
+  color: #dce8f8 !important;
+}
+#retroweb-2000s-statusbar .rw-sb-group { display: flex !important; align-items: center !important; gap: 6px !important; }
+#retroweb-2000s-statusbar .rw-sb-cell { padding: 1px 8px !important; line-height: 16px !important; }
+html.retroweb-active[data-retroweb-mode="light"] #retroweb-2000s-statusbar .rw-sb-cell {
+  background: #ece9d8 !important;
+  border-top: 1px solid #808080 !important;
+  border-left: 1px solid #808080 !important;
+  border-right: 1px solid #ffffff !important;
+  border-bottom: 1px solid #ffffff !important;
+}
+html.retroweb-active[data-retroweb-mode="dark"] #retroweb-2000s-statusbar .rw-sb-cell {
+  background: #141922 !important;
+  border: 1px solid #3c4a61 !important;
+}
+#retroweb-2000s-statusbar .rw-sb-counter code {
+  background: #000000 !important;
+  color: #00ff55 !important;
+  padding: 0 5px !important;
+  font-weight: bold !important;
+  letter-spacing: 1px !important;
+}
+#retroweb-2000s-statusbar .rw-sb-top {
+  padding: 1px 8px !important;
+  font-size: 11px !important;
+  cursor: pointer !important;
+  min-height: 18px !important;
+}
+
+@media print {
+  #retroweb-2000s-statusbar,
+  #retroweb-2000s-crt {
+    display: none !important;
+  }
+  html.retroweb-active body {
+    padding-bottom: 0 !important;
+  }
+}
